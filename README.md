@@ -120,7 +120,7 @@
 
 <table width="100%">
   <tr>
-    <td valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Under-Taker1812/solarwinds-ipam-udt-lab">solarwinds-ipam-udt-lab</a></h4>
       <p>A test bench for SolarWinds IPAM and UDT with a real Juniper SRX220 and Cisco Catalyst 1200. The write-up lists what was measured and what was never tested. One finding: UDT shows where traffic flows, not where devices exist.</p>
       <p>
@@ -128,6 +128,17 @@
         <img src="https://img.shields.io/badge/SCENARIOS%20LISTED-96-22C55E?style=flat-square&labelColor=0D2818" alt="96 scenarios listed" />
         <a href="https://github.com/Under-Taker1812/solarwinds-ipam-udt-lab/blob/main/docs/09-test-results.md">
           <img src="https://img.shields.io/badge/READ%20THE%20FINDINGS-%E2%86%92-22C55E?style=flat-square&labelColor=0D2818" alt="Read the findings" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Under-Taker1812/dockerized-service-pipeline">dockerized-service-pipeline</a></h4>
+      <p>A GitLab CI pipeline that builds, scans, signs and deploys a container through a private Harbor registry. The gate was tested with an unsigned image: the deploy job stopped it before the pull.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PIPELINE-7%20jobs-22C55E?style=flat-square&labelColor=0D2818" alt="7 pipeline jobs" />
+        <img src="https://img.shields.io/badge/SIGNING-cosign-22C55E?style=flat-square&labelColor=0D2818" alt="cosign image signing" />
+        <a href="https://github.com/Under-Taker1812/dockerized-service-pipeline/blob/main/docs/05-signing.md">
+          <img src="https://img.shields.io/badge/READ%20THE%20GATE%20TEST-%E2%86%92-22C55E?style=flat-square&labelColor=0D2818" alt="Read the gate test" />
         </a>
       </p>
     </td>
@@ -197,9 +208,11 @@
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>Security &amp; identity</b><br><sub>SIEM, host hardening, firewalling, directory services</sub></td>
+    <td valign="middle"><b>Security &amp; identity</b><br><sub>SIEM, host hardening, firewalling, image scanning and signing, directory services</sub></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/Wazuh-0D2818?style=flat-square" alt="Wazuh" />
+      <img src="https://img.shields.io/badge/Trivy-0D2818?style=flat-square&logo=trivy&logoColor=22C55E" alt="Trivy" />
+      <img src="https://img.shields.io/badge/cosign-0D2818?style=flat-square" alt="cosign" />
       <img src="https://img.shields.io/badge/iptables%20%2F%20nftables-0D2818?style=flat-square&logo=linux&logoColor=22C55E" alt="iptables and nftables" />
       <img src="https://img.shields.io/badge/Active%20Directory-0D2818?style=flat-square" alt="Active Directory" />
     </td>
